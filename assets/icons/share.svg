@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 -1 24 33"
+     fill="none"
+     stroke="#173049"
+     stroke-width="1.6"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+  <!-- Taller arrow -->
+  <path d="M12 19.5 V-0.5"/>
+  <path d="M7 4.5 L12 -0.5 L17 4.5"/>
+
+  <!-- Square with narrow opening -->
+  <path d="M7.5 8 H4
+           Q0.5 8 0.5 11.5
+           V28
+           Q0.5 31.5 4 31.5
+           H20
+           Q23.5 31.5 23.5 28
+           V11.5
+           Q23.5 8 20 8
+           H16.5"/>
+
+</svg>

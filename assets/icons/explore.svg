@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 24 24">
+
+  <circle cx="12" cy="12" r="11.3"
+          fill="none"
+          stroke="#173049"
+          stroke-width="1.0"/>
+
+  <path fill="#173049" fill-rule="evenodd"
+        d="M19 5 L14.1 14.1 L5 19 L9.9 9.9 Z
+           M12 10.65
+           A1.35 1.35 0 1 0 12 13.35
+           A1.35 1.35 0 1 0 12 10.65 Z"/>
+
+</svg>

@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "72T6CNLVJC.com.example.fairCurrents",
+        "paths": [
+          "/*"
+        ]
+      }
+    ]
+  }
+}
